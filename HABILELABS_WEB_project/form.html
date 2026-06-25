@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="form.css" />
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/512/5968/5968528.png" />
+    <title>Registration Form</title>
+  </head>
+  <body>
+    <form action="">
+      <h1>Registration Form</h1>
+     
+       
+        <input type="text" name="name" placeholder="Name*" autofocus required />
+        <input type="email" name="email" placeholder="Email*" required />
+        <input
+          type="password"
+          name="password"
+          placeholder="Password*"
+          required />
+        <input
+          type="tel"
+          name="tel"
+          maxlength="10"
+          numeric
+          required
+          placeholder="Phone Number*" />
+        <label> <input type="radio" name="gender" required />Male </label>
+        <label> <input type="radio" name="gender" />Female </label>
+        <select name="subjects" required>
+          <option selected disabled>Select Streams</option>
+         
+            <option value="maths">Computer Science</option>
+            <option value="english">Commerce </option>
+            <option value="science">Arts</option>
+        
+        </select>
+      
+      <textarea
+        name="message"
+        placeholder="Your Message"
+        rows="5"
+        cols="5"></textarea>
+     
+      <hr />
+     
+      
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/wqpDpvlYRhs?si=xR2cFjmBWEcfriy- &autoplay=1&mute=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+       <audio controls autoplay title="Audio from web">
+        <source src="https://samplelib.com/mp3/sample-3s.mp3" />
+      </audio>
+      <button type="submit" >Submit</button>
+    </form>
+  </body>
+</html>
+ 
